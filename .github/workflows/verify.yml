@@ -32,7 +32,7 @@ concurrency:
 env:
   LOG_NAME: log.emojery.app
   API: https://api.emojery.app
-  VERIFIER_COMMIT: 3a82dd09558b685727f8eff38bf16794485d6382
+  VERIFIER_COMMIT: 3f45448d894366b2746fbc2883c169019bd663b3
 
 jobs:
   check:
